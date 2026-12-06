@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "certxiv": {
+      "type": "http",
+      "url": "https://certxiv.org/mcp"
+    }
+  }
+}

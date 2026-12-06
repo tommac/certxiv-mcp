@@ -1,0 +1,44 @@
+{
+  "name": "certxiv-mcp",
+  "version": "0.1.0",
+  "mcpName": "org.certxiv/journal",
+  "description": "Model Context Protocol (MCP) stdio bridge and agent skills for certXiv.org — search machine-checked research, trace replay records, and verify reference lists.",
+  "type": "module",
+  "bin": {
+    "certxiv-mcp": "./bin/certxiv-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    ".mcp.json",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/certxiv-mcp.mjs",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tommac/certxiv-mcp.git"
+  },
+  "homepage": "https://certxiv.org/developers",
+  "bugs": {
+    "url": "https://github.com/tommac/certxiv-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "certxiv",
+    "citations",
+    "bibtex",
+    "lean4",
+    "formal-verification",
+    "reproducible-research"
+  ],
+  "license": "MIT"
+}
