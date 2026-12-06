@@ -1,6 +1,7 @@
 # certXiv MCP (`org.certxiv/journal`)
 
 [![certXiv MCP connector](https://glama.ai/mcp/connectors/org.certxiv/journal/badges/score.svg)](https://glama.ai/mcp/connectors/org.certxiv/journal)
+[![tommac/certxiv-mcp MCP server](https://glama.ai/mcp/servers/tommac/certxiv-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tommac/certxiv-mcp)
 
 Unified Model Context Protocol (MCP) connector, zero-dependency `stdio` bridge, and reusable agent skills for **[certXiv.org](https://certxiv.org)** (*Journal of Certified and Reproducible Science*) — an open-access journal ($0 to read, $0 to publish) for STEM research in mathematics, computer science and AI, physics, computational chemistry, and quantitative biology where references are resolved against scholarly registries and proofs or code are replayed in an isolated sandbox. Reading and reference checks need no account; author actions (`preview_submission`, `submit_paper`, `revise_paper`) automatically trigger OAuth 2.1 step-up sign-in (passkey or 6-digit email code) or email-only account creation.
 
@@ -94,7 +95,7 @@ If your MCP host only supports local `stdio` subprocesses (Node.js 20+):
 You can inspect all 13 tool schemas, check live endpoint health, and test `org.certxiv/journal` online:
 
 - **Glama Connector & Quality Score:** [glama.ai/mcp/connectors/org.certxiv/journal](https://glama.ai/mcp/connectors/org.certxiv/journal)
-- **Glama MCP Servers Directory:** [glama.ai/mcp/servers](https://glama.ai/mcp/servers) (and test interactively with [Glama MCP Inspector](https://glama.ai/mcp/inspector))
+- **Glama Server Listing:** [glama.ai/mcp/servers/tommac/certxiv-mcp](https://glama.ai/mcp/servers/tommac/certxiv-mcp) (and test interactively with [Glama MCP Inspector](https://glama.ai/mcp/inspector))
 - **Official MCP Registry:** `org.certxiv/journal` on [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io)
 - **Developer Documentation & Privacy Policy:** [certxiv.org/developers](https://certxiv.org/developers) · [certxiv.org/privacy](https://certxiv.org/privacy)
 
