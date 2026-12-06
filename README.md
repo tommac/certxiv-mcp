@@ -62,7 +62,7 @@ If your MCP host only supports local `stdio` subprocesses (Node.js 20+):
   "mcpServers": {
     "certxiv": {
       "command": "npx",
-      "args": ["-y", "certxiv-mcp"]
+      "args": ["-y", "github:tommac/certxiv-mcp"]
     }
   }
 }
